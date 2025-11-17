@@ -1,0 +1,16 @@
+/* Footer.css - Unified Design System */
+:root {
+  --neutral-dark: #111827;
+  --font-heading: 'Poppins', sans-serif;
+  --shadow: 0 4px 16px rgba(30,58,138,0.08);
+}
+.footer {
+  background: var(--neutral-dark);
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0;
+  width: 100%;
+  font-size: 1rem;
+  font-family: var(--font-heading);
+  box-shadow: var(--shadow);
+}

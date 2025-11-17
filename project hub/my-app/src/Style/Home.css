@@ -1,0 +1,20 @@
+
+
+:root {
+
+ --primary: #1E3A8A;
+  --secondary: #3B82F6;
+  --accent-color: #4facfe;
+  --text-dark: #2c3e50;
+  --text-medium: #5a6b7e;
+  --text-light: #7f8c8d;
+  --background-light: #f5f7fa;
+  --background-lighter: #ffffff;
+  --card-background: #f0f4ff;
+  --card-hover: #e1ecff;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-hover: 0 8px 20px rgba(0, 0, 0, 0.15);
+  --gradient: linear-gradient(135deg, #192a56 0%, #273c75 100%);
+  --gradient-reverse: linear-gradient(135deg, #273c75 0%, #192a56 100%);
+}
+

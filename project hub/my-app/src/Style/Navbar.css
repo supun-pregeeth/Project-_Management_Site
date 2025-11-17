@@ -1,0 +1,168 @@
+/* Navbar.css - Unified Design System */
+:root {
+  --primary: #1E3A8A;
+  --secondary: #3B82F6;
+  --neutral-light: #F3F4F6;
+  --neutral-dark: #111827;
+  --font-heading: 'Poppins', sans-serif;
+  --radius: 0.75rem;
+  --shadow: 0 4px 16px rgba(30,58,138,0.08);
+}
+
+.navbar {
+  background: var(--primary);
+  color: #fff;
+  font-family: var(--font-heading);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Already correct */
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+.navbar-list {
+  list-style: none;
+  display: flex;
+  margin-left: auto; /* This pushes it to the right */
+  padding: 0;
+  gap: 1rem; /* Optional: space between items */
+  align-items: center;
+}
+
+
+/* Navbar Items */
+.navbar-list li {
+  position: relative;
+}
+
+/* Navbar Links */
+.navbar-list li a {
+  text-decoration: none;
+  color: #fff;
+  font-family: var(--font-heading);
+  padding: 0.8rem 1.2rem;
+  border-radius: var(--radius);
+  transition: background 0.3s, color 0.3s;
+  font-weight: 500;
+}
+
+/* Hover Effects */
+.navbar-list li a:hover {
+  color: var(--secondary);
+  background: rgba(255,255,255,0.08);
+}
+
+/* Active Link Style */
+.navbar-list li a.active {
+  color: var(--secondary);
+  background: rgba(59,130,246,0.12);
+}
+
+/* Sign In Button Container */
+.navbar-list li:last-child {
+  margin-left: 1rem;
+}
+
+/* Mobile Menu Toggle (for future enhancement) */
+.mobile-menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 2rem;
+  height: 2rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 10;
+}
+
+.mobile-menu-toggle span {
+  width: 2rem;
+  height: 0.25rem;
+  background: #ecf0f1;
+  border-radius: 10px;
+  transition: all 0.3s linear;
+  position: relative;
+  transform-origin: 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .navbar-list {
+    padding: 1rem;
+  }
+  
+  .navbar-list li a {
+    padding: 0.6rem 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+  }
+  
+  .navbar-list {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+  }
+  
+  .navbar-list.active {
+    max-height: 500px;
+  }
+  
+  .navbar-list li {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .navbar-list li a {
+    padding: 1rem;
+    border-radius: 0;
+  }
+  
+  .navbar-list li:last-child {
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+  
+  .navbar-list li a::before {
+    display: none;
+  }
+  
+  /* Mobile menu toggle (would need JS implementation) */
+  .mobile-menu-toggle {
+    display: flex;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+  }
+  
+  /* Animation for hamburger to X */
+  .mobile-menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg);
+  }
+  
+  .mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .mobile-menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-list li a {
+    font-size: 0.9rem;
+  }
+}

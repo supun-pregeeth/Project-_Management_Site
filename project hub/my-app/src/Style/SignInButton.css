@@ -1,0 +1,17 @@
+.sign-in-button {
+    padding: 8px 16px;
+    background-color: #de8806;
+    border-radius: 8px;
+    color: white;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* .sign-in-button:hover { 
+  background-color: #724702;
+}
+ */
+
+

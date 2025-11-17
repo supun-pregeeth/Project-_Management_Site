@@ -1,0 +1,141 @@
+/* Design System - Modern, Minimal, Responsive */
+:root {
+  --primary: #1E3A8A;
+  --secondary: #3B82F6;
+  --neutral-light: #F3F4F6;
+  --neutral-dark: #111827;
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --radius: 0.75rem;
+  --shadow: 0 4px 16px rgba(30,58,138,0.08);
+}
+
+/* 1. Body & Headings */
+body {
+  font-family: var(--font-body);
+  background: var(--neutral-light);
+  color: var(--neutral-dark);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--primary);
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+/* 2. Buttons */
+.button, button {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  font-size: 1rem;
+  box-shadow: var(--shadow);
+}
+.button-primary, button.button-primary {
+  background: var(--primary);
+  color: #fff;
+}
+.button-primary:hover, button.button-primary:hover {
+  background: var(--secondary);
+}
+.button-secondary, button.button-secondary {
+  background: var(--secondary);
+  color: #fff;
+}
+.button-secondary:hover, button.button-secondary:hover {
+  background: var(--primary);
+}
+
+/* 3. Inputs/Forms */
+input, textarea, select {
+  font-family: var(--font-body);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--neutral-dark);
+  font-size: 1rem;
+  background: #fff;
+  color: var(--neutral-dark);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(30,58,138,0.04);
+}
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--secondary);
+}
+label {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  display: block;
+  color: var(--neutral-dark);
+}
+
+/* 4. Cards */
+.card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  transition: box-shadow 0.2s;
+}
+.card:hover {
+  box-shadow: 0 8px 32px rgba(30,58,138,0.12);
+}
+
+/* 5. Navigation Bar & Footer */
+.navbar {
+  background: var(--primary);
+  color: #fff;
+  font-family: var(--font-heading);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow);
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 1rem;
+  transition: color 0.2s;
+}
+.navbar a:hover {
+  color: var(--secondary);
+}
+.footer {
+  background: var(--neutral-dark);
+  color: #fff;
+  font-family: var(--font-heading);
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 4rem;
+  box-shadow: var(--shadow);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+  .card { padding: 1rem; }
+  .navbar { flex-direction: column; padding: 1rem; }
+}
+@media (max-width: 600px) {
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.2rem; }
+  .navbar a { margin: 0 0.5rem; }
+  .footer { padding: 1rem 0; }
+}

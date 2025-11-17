@@ -1,0 +1,156 @@
+/* Hero.css - Unified Design System */
+:root {
+  --primary: #1E3A8A;
+  --secondary: #3B82F6;
+  --neutral-light: #F3F4F6;
+  --neutral-dark: #111827;
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --radius: 0.75rem;
+  --shadow: 0 4px 16px rgba(30,58,138,0.08);
+}
+
+.hero {
+  height: 90vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  background: var(--neutral-light);
+}
+
+.header-text {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 3.5rem;
+  color: var(--primary);
+  line-height: 1.1;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(30,58,138,0.08);
+  letter-spacing: 0.02em;
+}
+
+.t-text {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--neutral-dark);
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .header-text {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+  
+  .t-text {
+    font-size: 1.1rem;
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-text {
+    font-size: 2rem;
+    letter-spacing: -0.01em;
+  }
+  
+  .t-text {
+    font-size: 1rem;
+  }
+}
+
+/* Optional: Add some hover effects */
+.header-text:hover {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+/* Smooth appearance animation */
+.header-text, .t-text {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main-search-form {
+  display: flex;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.main-search-form input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--neutral-dark);
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.main-search-form button {
+  flex: 0.25;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  border: none;
+  background-color: var(--primary);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.main-search-form button:hover {
+  background-color: var(--secondary);
+}
+
+.hero-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.post-project-btn, .join-team-btn {
+  background-color: var(--primary);
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+}
+
+.post-project-btn:hover, .join-team-btn:hover {
+  background-color: var(--secondary);
+}
+
+@media (max-width: 900px) {
+  .header-text { font-size: 2.5rem; }
+}
+
+@media (max-width: 600px) {
+  .header-text { font-size: 2rem; }
+  .t-text { font-size: 1rem; }
+}

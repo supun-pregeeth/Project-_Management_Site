@@ -1,0 +1,192 @@
+/* PostProject.css (compact version) */
+.post-project-container {
+  max-width: 720px; /* 750 → 700 */
+  margin: 0 auto;
+  padding: 1.5rem; /* 2rem → 1.5rem */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.post-project-header {
+  text-align: center;
+  margin-bottom: 1.5rem; /* 2rem → 1.5rem */
+}
+
+.post-project-header h1 {
+  color: #2c3e50;
+  margin-bottom: 0.4rem; /* slightly tighter */
+}
+
+.post-project-header p {
+  color: #7f8c8d;
+  font-size: 1rem; /* 1.1rem → 1rem */
+}
+
+.post-project-form {
+  background: white;
+  padding: 1.5rem; /* 2rem → 1.5rem */
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* softer */
+}
+
+.form-section {
+  margin-bottom: 1.5rem;  /* 2rem → 1.5rem */
+  padding-bottom: 1rem;   /* 1.5rem → 1rem */
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.form-section h3 {
+  color: #3498db;
+  margin-bottom: 1rem;   /* 1.5rem → 1rem */
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+  font-size: 1.05rem;    /* smaller heading */
+}
+
+.form-group {
+  margin-bottom: 1rem; /* tighter spacing */
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 0.6rem;  /* 0.75rem → 0.6rem */
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95rem; /* slightly smaller */
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.15);
+}
+
+.skills-input-container {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.skills-input-container input {
+  flex: 1;
+}
+
+.add-skill-btn {
+  padding: 0.5rem 1rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-skill-btn:hover {
+  background-color: #2980b9;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  display: inline-flex;
+  align-items: center;
+  background-color: #e1f0fa;
+  color: #3498db;
+  padding: 0.25rem 0.6rem; /* smaller */
+  border-radius: 18px;
+  font-size: 0.85rem; /* 0.9rem → 0.85rem */
+}
+
+.skill-tag button {
+  background: none;
+  border: none;
+  color: #3498db;
+  margin-left: 0.4rem;
+  cursor: pointer;
+  font-size: 1rem; /* slightly smaller */
+  line-height: 1;
+}
+
+.skill-tag button:hover {
+  color: #e74c3c;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem; /* tighter */
+  margin-top: 1.5rem; /* 2rem → 1.5rem */
+}
+
+.submit-btn {
+  padding: 0.6rem 1.5rem; /* smaller */
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #27ae60;
+}
+
+.cancel-btn {
+  padding: 0.6rem 1.5rem;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.cancel-btn:hover {
+  background-color: #c0392b;
+}
+
+@media (max-width: 768px) {
+  .post-project-container {
+    padding: 1rem;
+  }
+  
+  .post-project-form {
+    padding: 1rem;
+  }
+  
+  .skills-input-container {
+    flex-direction: column;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .submit-btn,
+  .cancel-btn {
+    width: 100%;
+  }
+}
